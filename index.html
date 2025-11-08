@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="icon" href="./rice_codesLOGOS/RiceCodes.png" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/11bdd8b393.js" crossorigin="anonymous"></script>
+  <title>SBA 5 - The Document Object Model</title>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav__main--wrapper">
+            <div class="nav__head--wrapper">
+                <figure class="nav__logo--wrapper">
+                    <img class="nav__logo"src="./rice_codesLOGOS/Rice_logo_only_no_background.png" alt="RiceCodes Logo">
+                </figure>
+                <h1>RiceCodes - Personal Blog Platform</h1>
+            </div>
+            <div class="nav__links--wrapper">
+                <ul class="nav__links">
+                    <li class="nav__link"><i class="fa-solid fa-circle-half-stroke"></i></li>
+                    <li class="nav__link"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="tasks__section--wrapper">
+                    <div class="tasks__title--wrapper">
+                        <h1 class="tasks__title">TASKS</h1>
+
+                        <div class="filter-task__section--wrapper">
+                            <select name="filter-task" defaultValue="DEFAULT"  id="filter-task">
+                                <option value="DEFAULT" disabled>Sort</option>
+                                <option value="A_TO_Z">Cateogory A-Z</option>
+                                <option value="Z_TO_A">Cateogory Z-A</option>
+                                <option value="DATE_DUE">Due Date</option>
+                                <option value="COMPLETE">Complete</option> 
+                                <option value="NOT_COMPLETE">Incomplete</option> 
+                                <!-- how many options have the most quaity -->
+                            </select>
+                            
+                        </div>
+                    </div>
+                    <div class="tasks--wrapper">
+                        <div class="task--wrapper template">
+                                <h1 class="task__title">Complete SBA</h1>
+                                <textarea name="task__content" id="task__content">
+                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusamus tempore minus hic doloremque quidem! Aut?...
+                                </textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <!-- new task model -->
+        </div>
+        <div>
+            <!-- edit task Model -->
+        </div>
+        <div>
+            <!-- add new task button -->
+        </div>
+    </main>
+    <footer id="footer" class="footer__links--wrapper">
+        <ul class="footer__links">
+            <li class="footer__link"><a href="https://app.joinhandshake.com/profiles/gqqjmh" target="_blank"><i class="fa-solid fa-handshake"></i></a></li>
+            <li class="footer__link"><a href="https://https://github.com/MsRice" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+            <li class="footer__link"><a href="https://www.linkedin.com/in/patrice-maxwell" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li class="footer__link"><a href="https://www.thegrainofrice.com/patricemaxwell" target="_blank"><img class="footer__img" src="./rice_codesLOGOS/Rice_logo_only_no_background.png" alt=""></a></li>
+        </ul>
+        <p class="footer__link--copy">
+            &copy; Grain of Rice 🍚 2025 
+        </p>
+    </footer>
+</body>
+</html>
