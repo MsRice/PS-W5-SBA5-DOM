@@ -121,7 +121,7 @@ body{
 
 }
 
-.task__title {
+.task__title{
     flex: 1;
     text-align: center;
     border-bottom: 2px solid rgb(135, 82, 3);
@@ -131,7 +131,7 @@ body{
     padding: 10px 8px;
     flex: 5;   
 }
-
+.del__task--wrapper,
 .edit__task--wrapper{
     flex: 1;
     display: flex;
@@ -140,6 +140,7 @@ body{
     font-size: 1.5rem;
     padding: 0 10px 10px 0;
 }
+.del__task,
 .edit__task{
     color: rgb(219, 181, 126);
     background-color: rgb(135, 82, 3);
@@ -148,6 +149,7 @@ body{
     font-size: 1.2rem;
     transition: .1s;
 }
+.del__task:hover,
 .edit__task:hover{
     font-size: 1.4rem;
 
